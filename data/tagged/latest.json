@@ -1,5 +1,43 @@
 [
   {
+    "headline": "Pradip Kumar Mandal joins BEML as chief general manager – HR",
+    "url": "https://www.hrkatha.com/people/movement/pradip-kumar-mandal-joins-beml-as-chief-general-manager-hr/",
+    "published": "Fri, 18 Dec 2026 16:40:41 +0000",
+    "source_publication": "HR Katha",
+    "source_type": "rss",
+    "specialization_hint": "HR",
+    "summary": "Pradip Kumar Mandal joins BEML as chief general manager – HR",
+    "companies_mentioned": [],
+    "primary_specialization": "HR",
+    "secondary_specializations": []
+  },
+  {
+    "headline": "Former JPMorgan adviser sues bank over alleged sexual harassment and pay discrimination",
+    "url": "https://www.hrkatha.com/news/former-jpmorgan-adviser-sues-bank-over-alleged-sexual-harassment-and-pay-discrimination/",
+    "published": "Fri, 18 Dec 2026 16:16:47 +0000",
+    "source_publication": "HR Katha",
+    "source_type": "rss",
+    "specialization_hint": "HR",
+    "summary": "A former financial adviser has filed a federal lawsuit against JPMorgan Chase alleging sexual harassment, gender and age discrimination, and pay inequality across multiple branches. The plaintiff claims that supervisors ignored her complaints of inappropriate behavior and pressured her to give client accounts to younger male colleagues. JPMorgan terminated her in December 2025 following an internal email investigation, while the allegations in the lawsuit remain unproven in court.",
+    "companies_mentioned": [
+      "JPMorgan Chase"
+    ],
+    "primary_specialization": "HR",
+    "secondary_specializations": []
+  },
+  {
+    "headline": "Centre explores re-employment opportunities for elderly under ‘silver economy’ initiative",
+    "url": "https://www.hrkatha.com/news/centre-explores-re-employment-opportunities-for-elderly-under-silver-economy-initiative/",
+    "published": "Fri, 18 Dec 2026 11:50:26 +0000",
+    "source_publication": "HR Katha",
+    "source_type": "rss",
+    "specialization_hint": "HR",
+    "summary": "Centre explores re-employment opportunities for elderly under ‘silver economy’ initiative",
+    "companies_mentioned": [],
+    "primary_specialization": "HR",
+    "secondary_specializations": []
+  },
+  {
     "headline": "Over 50,000 young people enter Meghalaya’s workforce every year",
     "url": "https://www.hrkatha.com/news/over-50000-young-people-enter-meghalayas-workforce-every-year/",
     "published": "Fri, 18 Dec 2026 11:15:28 +0000",
@@ -18,8 +56,10 @@
     "source_publication": "HR Katha",
     "source_type": "rss",
     "specialization_hint": "HR",
-    "summary": "South Korea’s temporary workforce falls 1.8% in November to 4.86 million",
-    "companies_mentioned": [],
+    "summary": "South Korea’s temporary workforce contracted by 1.8% year-on-year in November to 4.86 million, even as total national employment rose slightly to 29.139 million. While the overall unemployment rate fell to 2%, labor force participation slipped alongside notable sectoral declines in agriculture and forestry. Despite these shifting workforce dynamics, South Korea continues to rank as one of the Asia-Pacific region's top staffing markets.",
+    "companies_mentioned": [
+      "Staffing Industry Analysts"
+    ],
     "primary_specialization": "HR",
     "secondary_specializations": []
   },
@@ -30,8 +70,11 @@
     "source_publication": "HR Katha",
     "source_type": "rss",
     "specialization_hint": "HR",
-    "summary": "EyePoint to cut 59% of workforce after further setback in late-stage drug trials",
-    "companies_mentioned": [],
+    "summary": "EyePoint Pharmaceuticals is cutting its workforce by an additional 59%, bringing total job reductions to approximately 80% following clinical trial failures for its eye disease drug Duravyu. The restructuring is projected to save $45 million annually, extending the company's cash runway to focus on an ongoing Phase 3 trial for diabetic macular oedema. Trial results for the remaining program are expected by the end of 2027.",
+    "companies_mentioned": [
+      "EyePoint Pharmaceuticals",
+      "Regeneron"
+    ],
     "primary_specialization": "HR",
     "secondary_specializations": []
   },
@@ -78,8 +121,10 @@
     "source_publication": "HR Katha",
     "source_type": "rss",
     "specialization_hint": "HR",
-    "summary": "Rising Star: Anubha Jain on choosing assignments she doesn’t yet know how to do",
-    "companies_mentioned": [],
+    "summary": "HR leader Anubha Jain has built a dynamic career by intentionally accepting roles that require learning new skills on the job, transitioning from talent design to hands-on business HR execution. Her approach emphasizes employee internal mobility, data-driven stakeholder alignment during tough organizational decisions, and practical AI adoption to optimize HR workflows.",
+    "companies_mentioned": [
+      "Microsoft"
+    ],
     "primary_specialization": "HR",
     "secondary_specializations": []
   },
@@ -90,12 +135,8 @@
     "source_publication": "HR Katha",
     "source_type": "rss",
     "specialization_hint": "HR",
-    "summary": "N.A.N. Silox GreenMet, a joint venture between India's N.A.N. GreenMet and Belgium's Silox Group, has expanded its investment in an Andhra Pradesh battery recycling facility to Rs 3,200 crore. The Naidupeta plant will process 40,000 tonnes of lithium-ion batteries annually to recover essential minerals and manufacture advanced battery components, creating approximately 2,500 jobs. Expected to begin operations in 2027, the project aims to strengthen India's domestic electric vehicle supply chain and lessen import reliance.",
-    "companies_mentioned": [
-      "N.A.N. Silox GreenMet",
-      "N.A.N. GreenMet",
-      "Silox Group"
-    ],
+    "summary": "Rs 3,200-crore battery project in Andhra Pradesh to create 2,500 jobs",
+    "companies_mentioned": [],
     "primary_specialization": "HR",
     "secondary_specializations": []
   },
@@ -130,7 +171,7 @@
     "source_publication": "HR Katha",
     "source_type": "rss",
     "specialization_hint": "HR",
-    "summary": "Cybersecurity startup Vanta is laying off 16% of its workforce, affecting over 315 employees, despite recently surpassing $400 million in annualized recurring revenue. CEO Christina Cacioppo attributed the restructuring to operational redundancies and the rising role of AI in software development, which enables smaller, more efficient teams. The move reflects a growing trend in the tech sector of decoupling headcount growth from financial expansion to prioritize organizational efficiency.",
+    "summary": "Cybersecurity startup Vanta is reducing its workforce by 16%, laying off over 315 employees despite recently surpassing $400 million in annualized recurring revenue. CEO Christina Cacioppo attributed the restructuring to organizational redundancies, slower decision-making, and the growing role of AI in automating software development tasks. The decision highlights a broader shift in the tech sector where strong revenue growth no longer automatically translates to headcount expansion.",
     "companies_mentioned": [
       "Vanta",
       "PitchBook"
@@ -151,39 +192,99 @@
     "secondary_specializations": []
   },
   {
-    "headline": "IBM lays off 230 employees in Costa Rica during routine morning meeting",
-    "url": "https://www.hrkatha.com/news/ibm-lays-off-230-employees-in-costa-rica-during-routine-morning-meeting/",
-    "published": "Thu, 17 Dec 2026 11:30:29 +0000",
-    "source_publication": "HR Katha",
+    "headline": "JioStar launches The Forward View to discuss media measurement",
+    "url": "https://www.afaqs.com/companies/jiostar-launches-the-forward-view-to-discuss-media-measurement-12928105",
+    "published": "Sat, 19 Dec 2026 15:50:06 +0530",
+    "source_publication": "afaqs! : Latest Posts",
     "source_type": "rss",
-    "specialization_hint": "HR",
-    "summary": "IBM lays off 230 employees in Costa Rica during routine morning meeting",
+    "specialization_hint": "Marketing",
+    "summary": "JioStar launches The Forward View to discuss media measurement",
     "companies_mentioned": [],
-    "primary_specialization": "HR",
+    "primary_specialization": "Marketing",
     "secondary_specializations": []
   },
   {
-    "headline": "Balasubramaniam Aiyaswamy joins CG Power as GCHRO",
-    "url": "https://www.hrkatha.com/people/movement/balasubramaniam-aiyaswamy-joins-cg-power-as-gchro/",
-    "published": "Thu, 17 Dec 2026 11:00:17 +0000",
-    "source_publication": "HR Katha",
+    "headline": "Kriti Sanon highlights Cellecor's washing machine features in new ad",
+    "url": "https://www.afaqs.com/news/advertising/kriti-sanon-highlights-cellecors-washing-machine-features-in-new-ad-12927315",
+    "published": "Sat, 19 Dec 2026 11:31:13 +0530",
+    "source_publication": "afaqs! : Latest Posts",
     "source_type": "rss",
-    "specialization_hint": "HR",
-    "summary": "Balasubramaniam Aiyaswamy joins CG Power as GCHRO",
+    "specialization_hint": "Marketing",
+    "summary": "Kriti Sanon highlights Cellecor's washing machine features in new ad",
     "companies_mentioned": [],
-    "primary_specialization": "HR",
+    "primary_specialization": "Marketing",
     "secondary_specializations": []
   },
   {
-    "headline": "US launches SI Workforce Hub to track AI’s impact on jobs and skills",
-    "url": "https://www.hrkatha.com/global-hr-news/us-launches-si-workforce-hub-to-track-ais-impact-on-jobs-and-skills/",
-    "published": "Thu, 17 Dec 2026 10:30:59 +0000",
-    "source_publication": "HR Katha",
+    "headline": "Farhan & Ananya get into a pronunciation debate in QUEO's new ad",
+    "url": "https://www.afaqs.com/news/advertising/farhan-ananya-get-into-a-pronunciation-debate-in-queos-new-ad-12927279",
+    "published": "Sat, 19 Dec 2026 11:19:22 +0530",
+    "source_publication": "afaqs! : Latest Posts",
     "source_type": "rss",
-    "specialization_hint": "HR",
-    "summary": "US launches SI Workforce Hub to track AI’s impact on jobs and skills",
+    "specialization_hint": "Marketing",
+    "summary": "Farhan & Ananya get into a pronunciation debate in QUEO's new ad",
     "companies_mentioned": [],
-    "primary_specialization": "HR",
+    "primary_specialization": "Marketing",
+    "secondary_specializations": []
+  },
+  {
+    "headline": "afaqs! Brand Storyz Awards: Winners Announced for 2026 Edition",
+    "url": "https://www.afaqs.com/afaqs-live-events/afaqs-brand-storyz-awards-winners-announced-for-2026-edition-12921378",
+    "published": "Sat, 19 Dec 2026 05:30:37 +0530",
+    "source_publication": "afaqs! : Latest Posts",
+    "source_type": "rss",
+    "specialization_hint": "Marketing",
+    "summary": "afaqs! Brand Storyz Awards: Winners Announced for 2026 Edition",
+    "companies_mentioned": [],
+    "primary_specialization": "Marketing",
+    "secondary_specializations": []
+  },
+  {
+    "headline": "Nykaa names three Gen Z winners as its new faces of Nykaa",
+    "url": "https://www.afaqs.com/news/mktg/nykaa-names-three-gen-z-winners-as-its-new-faces-of-nykaa-12922509",
+    "published": "Fri, 18 Dec 2026 18:21:14 +0530",
+    "source_publication": "afaqs! : Latest Posts",
+    "source_type": "rss",
+    "specialization_hint": "Marketing",
+    "summary": "Nykaa names three Gen Z winners as its new faces of Nykaa",
+    "companies_mentioned": [],
+    "primary_specialization": "Marketing",
+    "secondary_specializations": []
+  },
+  {
+    "headline": "DCP India rolls out 40+ Marvel collaborations for ‘Avengers: Doomsday’",
+    "url": "https://www.afaqs.com/news/mktg/dcp-india-rolls-out-40-marvel-collaborations-for-avengers-doomsday-12922288",
+    "published": "Fri, 18 Dec 2026 18:01:03 +0530",
+    "source_publication": "afaqs! : Latest Posts",
+    "source_type": "rss",
+    "specialization_hint": "Marketing",
+    "summary": "DCP India rolls out 40+ Marvel collaborations for ‘Avengers: Doomsday’",
+    "companies_mentioned": [],
+    "primary_specialization": "Marketing",
+    "secondary_specializations": []
+  },
+  {
+    "headline": "Lay’s brings Lay’s STAX stacked chips to India",
+    "url": "https://www.afaqs.com/news/mktg/lays-brings-lays-stax-stacked-chips-to-india-12922256",
+    "published": "Fri, 18 Dec 2026 17:48:52 +0530",
+    "source_publication": "afaqs! : Latest Posts",
+    "source_type": "rss",
+    "specialization_hint": "Marketing",
+    "summary": "Lay’s brings Lay’s STAX stacked chips to India",
+    "companies_mentioned": [],
+    "primary_specialization": "Marketing",
+    "secondary_specializations": []
+  },
+  {
+    "headline": "AAAI names Prasoon Joshi as chief mentor of Goafest 2027",
+    "url": "https://www.afaqs.com/people-spotting/aaai-names-prasoon-joshi-as-chief-mentor-of-goafest-2027-12922227",
+    "published": "Fri, 18 Dec 2026 17:39:06 +0530",
+    "source_publication": "afaqs! : Latest Posts",
+    "source_type": "rss",
+    "specialization_hint": "Marketing",
+    "summary": "AAAI names Prasoon Joshi as chief mentor of Goafest 2027",
+    "companies_mentioned": [],
+    "primary_specialization": "Marketing",
     "secondary_specializations": []
   },
   {
@@ -266,102 +367,6 @@
     "source_type": "rss",
     "specialization_hint": "Marketing",
     "summary": "India Today to host Telangana roundtable with Revanth Reddy",
-    "companies_mentioned": [],
-    "primary_specialization": "Marketing",
-    "secondary_specializations": []
-  },
-  {
-    "headline": "Sharvari adds a touch of glamour to Lifestyle’s latest sale campaign",
-    "url": "https://www.afaqs.com/news/advertising/sharvari-adds-a-touch-of-glamour-to-lifestyles-latest-sale-campaign-12921368",
-    "published": "Fri, 18 Dec 2026 14:41:53 +0530",
-    "source_publication": "afaqs! : Latest Posts",
-    "source_type": "rss",
-    "specialization_hint": "Marketing",
-    "summary": "Sharvari adds a touch of glamour to Lifestyle’s latest sale campaign",
-    "companies_mentioned": [],
-    "primary_specialization": "Marketing",
-    "secondary_specializations": []
-  },
-  {
-    "headline": "Star Jalsha's Khelo Bangla secures five sponsors ahead of premiere",
-    "url": "https://www.afaqs.com/news/mktg/star-jalshas-khelo-bangla-secures-five-sponsors-ahead-of-premiere-12921220",
-    "published": "Fri, 18 Dec 2026 14:00:49 +0530",
-    "source_publication": "afaqs! : Latest Posts",
-    "source_type": "rss",
-    "specialization_hint": "Marketing",
-    "summary": "Star Jalsha's Khelo Bangla secures five sponsors ahead of premiere",
-    "companies_mentioned": [],
-    "primary_specialization": "Marketing",
-    "secondary_specializations": []
-  },
-  {
-    "headline": "Ranbir & Alia bring household chaos to FabriCare’s new campaign",
-    "url": "https://www.afaqs.com/news/advertising/ranbir-alia-bring-household-chaos-to-fabricares-new-campaign-12921163",
-    "published": "Fri, 18 Dec 2026 13:48:19 +0530",
-    "source_publication": "afaqs! : Latest Posts",
-    "source_type": "rss",
-    "specialization_hint": "Marketing",
-    "summary": "Ranbir & Alia bring household chaos to FabriCare’s new campaign",
-    "companies_mentioned": [],
-    "primary_specialization": "Marketing",
-    "secondary_specializations": []
-  },
-  {
-    "headline": "JioStar becomes official broadcast & streaming partner for PWL Season 6",
-    "url": "https://www.afaqs.com/news/mktg/jiostar-becomes-official-broadcast-streaming-partner-for-pwl-season-6-12921086",
-    "published": "Fri, 18 Dec 2026 13:15:21 +0530",
-    "source_publication": "afaqs! : Latest Posts",
-    "source_type": "rss",
-    "specialization_hint": "Marketing",
-    "summary": "JioStar becomes official broadcast & streaming partner for PWL Season 6",
-    "companies_mentioned": [],
-    "primary_specialization": "Marketing",
-    "secondary_specializations": []
-  },
-  {
-    "headline": "G. Shankara becomes first Indian MD and COO at Toyota Kirloskar",
-    "url": "https://www.afaqs.com/people-spotting/g-shankara-becomes-first-indian-md-and-coo-at-toyota-kirloskar-12921094",
-    "published": "Fri, 18 Dec 2026 13:12:34 +0530",
-    "source_publication": "afaqs! : Latest Posts",
-    "source_type": "rss",
-    "specialization_hint": "Marketing",
-    "summary": "G. Shankara becomes first Indian MD and COO at Toyota Kirloskar",
-    "companies_mentioned": [],
-    "primary_specialization": "Marketing",
-    "secondary_specializations": []
-  },
-  {
-    "headline": "Omnicom's Philippe Krakowsky steps down as co-president and co-COO",
-    "url": "https://www.afaqs.com/people-spotting/omnicoms-philippe-krakowsky-steps-down-as-co-president-and-co-coo-12920954",
-    "published": "Fri, 18 Dec 2026 12:53:31 +0530",
-    "source_publication": "afaqs! : Latest Posts",
-    "source_type": "rss",
-    "specialization_hint": "Marketing",
-    "summary": "Omnicom's Philippe Krakowsky steps down as co-president and co-COO",
-    "companies_mentioned": [],
-    "primary_specialization": "Marketing",
-    "secondary_specializations": []
-  },
-  {
-    "headline": "Rusk Media brings brands together for AI-led reality show SUPER SMART",
-    "url": "https://www.afaqs.com/news/ott-streaming/rusk-media-brings-brands-together-for-ai-led-reality-show-super-smart-12920842",
-    "published": "Fri, 18 Dec 2026 12:38:10 +0530",
-    "source_publication": "afaqs! : Latest Posts",
-    "source_type": "rss",
-    "specialization_hint": "Marketing",
-    "summary": "Rusk Media brings brands together for AI-led reality show SUPER SMART",
-    "companies_mentioned": [],
-    "primary_specialization": "Marketing",
-    "secondary_specializations": []
-  },
-  {
-    "headline": "AB InBev India names former HUL executive Sairam Subramanian as marketing head",
-    "url": "https://www.afaqs.com/people-spotting/ab-inbev-india-names-former-hul-executive-sairam-subramanian-as-marketing-head-12920853",
-    "published": "Fri, 18 Dec 2026 12:34:14 +0530",
-    "source_publication": "afaqs! : Latest Posts",
-    "source_type": "rss",
-    "specialization_hint": "Marketing",
-    "summary": "AB InBev India names former HUL executive Sairam Subramanian as marketing head",
     "companies_mentioned": [],
     "primary_specialization": "Marketing",
     "secondary_specializations": []
